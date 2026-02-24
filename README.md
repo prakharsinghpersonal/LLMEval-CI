@@ -1,0 +1,1 @@
+# LLMEval-CI\n\n**LLMEval: CI/CD Quality Drift Prevention - Automated regression tests against fine-tuned LLMs.**\n\n## Tech Stack\n- Python\n- Pytest\n- GitHub Actions\n- Claude Code\n

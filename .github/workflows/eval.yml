@@ -1,0 +1,8 @@
+name: LLM Evaluation
+on: [push]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    - run: pytest tests/
